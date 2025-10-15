@@ -1,0 +1,2 @@
+[console_scripts]
+mlboil = multilang_boilerplate.cli:main

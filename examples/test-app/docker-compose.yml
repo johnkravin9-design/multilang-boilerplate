@@ -1,0 +1,28 @@
+version: '3.8'
+services:
+  python-service:
+    build: ./backend/python
+    ports:
+      - "8000:8000"
+    environment:
+      - PROJECT_NAME=test-app
+  shell-service:
+    build: ./scripts
+    ports:
+      - "8000:8000"
+    environment:
+      - PROJECT_NAME=test-app
+
+  redis:
+    image: redis:alpine
+    ports:
+      - "6379:6379"
+
+  postgres:
+    image: postgres:15
+    environment:
+      POSTGRES_DB: test-app_db
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+    ports:
+      - "5432:5432"

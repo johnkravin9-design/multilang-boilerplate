@@ -1,0 +1,63 @@
+Metadata-Version: 2.4
+Name: multilang-boilerplate
+Version: 2.0.0
+Summary: Generate production-ready multi-language monorepo boilerplates
+Home-page: https://github.com/johnkravin9-design/multilang-boilerplate
+Author: John Kravin
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Topic :: Software Development :: Build Tools
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+License-File: LICENSE
+Requires-Dist: click>=8.0.0
+Requires-Dist: jinja2>=3.1.0
+Requires-Dist: pyyaml>=6.0
+Requires-Dist: cookiecutter>=2.1.0
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: license-file
+Dynamic: requires-dist
+Dynamic: requires-python
+Dynamic: summary
+
+# MultiLang-Boilerplate
+
+🚀 **Production-ready multi-language monorepo generator** - One command creates complete tech stacks with Shell, Python, Java, Web, Docker, CI/CD!
+
+[![PyPI](https://badge.fury.io/py/multilang-boilerplate.svg)](https://pypi.org/project/multilang-boilerplate/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+## Why MultiLang-Boilerplate?
+
+Stop wasting weeks on project setup! Generate:
+- ✅ **Multi-language services** (Python FastAPI, Java Spring Boot, Node Express)
+- ✅ **Modern web frontend** (React/Vue/Vanilla)
+- ✅ **Shell automation scripts**
+- ✅ **Docker containers** for all services
+- ✅ **CI/CD pipelines** (GitHub Actions)
+- ✅ **Database setup** (Postgres/Redis)
+- ✅ **Testing frameworks** pre-configured
+
+## Quick Start
+
+```bash
+# Install
+pip install multilang-boilerplate
+
+# Generate project
+mlboil --project-name my-awesome-app --languages python web shell java
+
+# Start everything
+cd my-awesome-app
+docker-compose up -d
+
+# Access services
+# Frontend: http://localhost:3000
+# Python API: http://localhost:8000
+# Java API: http://localhost:8080

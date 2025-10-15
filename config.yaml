@@ -1,0 +1,42 @@
+languages:
+  shell:
+    folder: "scripts"
+    templates:
+      - "setup.sh"
+      - "deploy.sh"
+      - "healthcheck.sh"
+    description: "Cross-platform shell utilities"
+  
+  python:
+    folder: "backend/python"
+    templates:
+      - "main.py"
+      - "requirements.txt"
+      - "Dockerfile"
+      - "tests/test_api.py"
+    description: "Python FastAPI backend"
+  
+  java:
+    folder: "backend/java"
+    templates:
+      - "pom.xml"
+      - "src/main/java/Application.java"
+      - "Dockerfile"
+    description: "Java Spring Boot service"
+  
+  web:
+    folder: "frontend"
+    templates:
+      - "package.json"
+      - "src/App.js"
+      - "Dockerfile"
+      - "vite.config.js"
+    description: "Modern web frontend"
+  
+  nodejs:
+    folder: "backend/node"
+    templates:
+      - "package.json"
+      - "server.js"
+      - "Dockerfile"
+    description: "Node.js Express API"

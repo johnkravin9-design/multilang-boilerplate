@@ -1,0 +1,11 @@
+LICENSE
+README.md
+setup.py
+multilang_boilerplate/__init__.py
+multilang_boilerplate/cli.py
+multilang_boilerplate.egg-info/PKG-INFO
+multilang_boilerplate.egg-info/SOURCES.txt
+multilang_boilerplate.egg-info/dependency_links.txt
+multilang_boilerplate.egg-info/entry_points.txt
+multilang_boilerplate.egg-info/requires.txt
+multilang_boilerplate.egg-info/top_level.txt
